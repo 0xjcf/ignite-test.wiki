@@ -13,7 +13,7 @@ igniteTest provides a unified API for testing Redux, XState, and MobX.
 state: { isSubmitting: false, error: null }
 ```
 
-### `assert`
+#### `assert`
 - **Description**: Validate the current state.
 - **Example**:
 ```typescript
@@ -23,7 +23,7 @@ assert: ({ state, root }) => {
 }
 ```
 
-### `pending`
+#### `pending`
 - **Description**: Validate intermediate state for asynchronous actions.
 - **Example**:
 ```typescript
@@ -33,7 +33,7 @@ pending: ({ state, root }) => {
 }
 ```
 
-### `resolve`
+#### `resolve`
 - **Description**: Validate success state for asynchronous actions.
 - **Example**:
 ```typescript
@@ -44,7 +44,7 @@ resolve: ({ state, root }) => {
 
 ```
 
-### `reject`
+#### `reject`
 - **Description**: Validate failure state for asynchronous actions.
 - **Example**:
 ```typescript
